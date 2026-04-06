@@ -1,0 +1,81 @@
+.workshop-tabs { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin:0 auto 24px; max-width:900px; }
+.workshop-tabs button {
+  border:1px solid rgba(25,36,103,0.2); background:white; color:var(--blue);
+  border-radius:100px; padding:8px 16px; font-size:0.85rem; font-weight:600; cursor:pointer; transition:var(--transition);
+}
+.workshop-tabs button:hover { border-color:var(--blue); transform:translateY(-1px); }
+.workshop-tabs button.active { background:var(--blue); color:white; border-color:var(--blue); }
+
+.workshop-card { background:white; border-radius:12px; padding:32px 24px; box-shadow:var(--shadow); border:1px solid rgba(25,36,103,0.06); transition:var(--transition); }
+.workshop-card:hover { box-shadow:var(--shadow-hover); transform:translateY(-4px); }
+.workshop-card.active { border-color:rgba(25,36,103,0.2); box-shadow:var(--shadow-hover); transform:translateY(-4px); }
+.workshop-card:focus-visible { outline:2px solid rgba(25,36,103,0.35); outline-offset:2px; }
+.workshop-icon {
+  width:52px; height:52px; border-radius:12px; margin-bottom:16px;
+  background:rgba(25,36,103,0.1); color:var(--blue); font-size:0.95rem; font-weight:800; letter-spacing:.03em;
+  display:flex; align-items:center; justify-content:center;
+}
+.workshop-card h3 { color:var(--blue); font-size:1.05rem; margin-bottom:10px; }
+.workshop-card p  { font-size:0.9rem; color:#555; line-height:1.7; }
+
+.workshop-detail {
+  margin-top:24px; border-radius:12px; background:#f8f9fb; border:1px solid rgba(25,36,103,0.1);
+  padding:20px 24px;
+}
+.workshop-detail-label {
+  text-transform:uppercase; letter-spacing:.1em; color:var(--grey-mid); font-size:0.74rem; font-weight:700; margin-bottom:8px;
+}
+.workshop-detail h3 { color:var(--blue); font-size:1.1rem; margin-bottom:8px; }
+.workshop-detail p { color:#4a4a4a; font-size:0.9rem; line-height:1.7; }
+
+.symposium-card {
+  background: linear-gradient(140deg, #16215f 0%, #23358f 100%);
+  border-radius:20px; padding:48px; color:white; position:relative; overflow:hidden;
+}
+.symposium-card::before { content:''; position:absolute; top:-60px; right:-60px; width:250px; height:250px; background:rgba(255,255,255,0.04); border-radius:50%; }
+.sym-inner { position:relative; z-index:1; }
+.sym-badges { display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:20px; }
+.upcoming-badge { display:inline-flex; align-items:center; gap:6px; background:rgba(46,133,85,0.2); color:#5bbd7f; border-radius:100px; padding:6px 16px; font-weight:700; font-size:0.8rem; }
+.date-chip { background:rgba(255,255,255,0.1); color:rgba(255,255,255,0.75); border-radius:100px; padding:5px 14px; font-size:0.8rem; font-weight:500; }
+.sym-grid { display:grid; grid-template-columns:1.2fr 1fr; gap:26px; align-items:start; }
+.symposium-card h2 { font-size:clamp(1.5rem,3.5vw,2.2rem); margin-bottom:14px; }
+.symposium-card p  { color:rgba(255,255,255,0.75); font-size:1rem; line-height:1.75; max-width:600px; }
+.sym-kpis { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:22px; max-width:420px; }
+.sym-kpis div { background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.14); border-radius:10px; padding:12px; text-align:center; }
+.sym-kpis strong { display:block; font-size:1.3rem; color:white; }
+.sym-kpis span { display:block; font-size:0.72rem; letter-spacing:.08em; text-transform:uppercase; color:rgba(255,255,255,0.7); margin-top:3px; }
+.sym-agenda {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.16);
+  border-radius: 14px;
+  padding: 18px;
+}
+.sym-agenda h4 { color: white; margin-bottom: 8px; font-size: 1rem; }
+.event-toggle-btn {
+  margin-top:4px; border:1px solid rgba(255,255,255,0.3); background:rgba(255,255,255,0.08);
+  color:white; border-radius:8px; padding:8px 14px; font-size:0.85rem; font-weight:600; cursor:pointer; transition:var(--transition);
+}
+.event-toggle-btn:hover { background:rgba(255,255,255,0.2); border-color:rgba(255,255,255,0.4); }
+.sym-features { display:flex; flex-direction:column; gap:9px; margin-top:14px; }
+.sym-feature { background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.15); border-radius:10px; padding:10px 12px; font-size:0.86rem; font-weight:500; }
+.agenda-collapsed { margin-top:12px; font-size:0.86rem; color:rgba(255,255,255,0.7); }
+
+.event-card { background:white; border-radius:12px; box-shadow:var(--shadow); overflow:hidden; border:1px solid rgba(25,36,103,0.06); }
+.event-card-top { background:var(--blue); color:white; padding:32px; display:flex; justify-content:space-between; align-items:flex-start; gap:16px; }
+.event-type { font-size:0.72rem; text-transform:uppercase; letter-spacing:.1em; opacity:.6; margin-bottom:6px; }
+.event-card-top h3 { font-size:1.4rem; }
+.event-sub { opacity:.7; font-size:0.9rem; margin-top:6px; }
+.date-badge { font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; border:1px solid rgba(255,255,255,0.4); border-radius:100px; padding:6px 12px; }
+.event-card-body { padding:32px; }
+.recap-stats { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-bottom:24px; }
+.recap-stat { text-align:center; background:#f8f9fb; border-radius:10px; padding:20px; }
+.recap-stat .n { display:block; font-size:1.6rem; font-weight:800; color:var(--blue); }
+.recap-stat .l { display:block; font-size:0.75rem; color:var(--grey-mid); font-weight:500; text-transform:uppercase; letter-spacing:.08em; margin-top:4px; }
+.event-card-body p { font-size:0.95rem; color:#444; line-height:1.75; }
+.event-pills { display:flex; flex-wrap:wrap; gap:10px; margin-top:20px; }
+.pill { background:rgba(25,36,103,0.07); color:var(--blue); border-radius:100px; padding:6px 16px; font-size:0.8rem; font-weight:600; }
+@media (max-width:900px) { .sym-grid { grid-template-columns:1fr; } }
+@media (max-width:600px) {
+  .symposium-card { padding: 30px 22px; }
+  .recap-stats { grid-template-columns:1fr; }
+}
